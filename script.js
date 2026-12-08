@@ -8,6 +8,7 @@ const IGNORAR = ['leddro.github.io', 'controlfin_app'];
 
 // Descrições personalizadas (opcional). Se o repositório não estiver aqui, usa a descrição do GitHub.
 const DESCRICOES = {
+    'elo-squad': 'App Flutter de elo, partidas e ranking entre amigos (LoL e TFT). Busca por Riot ID, histórico com cache offline, squads e ranking. FastAPI, Riverpod, 204 testes no app + 89 no backend.',
     'FutePlay': 'Projeto em Python para ajudar a definir as playlists em dia de jogo.',
     'Trybe': 'Exercícios e projetos desenvolvidos durante os estudos na Trybe.',
     'CampeonatoInterclasse': 'Projeto criado para ajudar na organização do interclasse 2025.',
